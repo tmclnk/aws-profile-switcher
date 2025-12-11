@@ -30,15 +30,10 @@ cp zsh/aws-profile-switcher.zsh ~/.oh-my-zsh/custom/
 
 **Vanilla ZSH:**
 
-```sh
-mkdir -p ~/.zsh/functions
-cp zsh/aws-profile-switcher.zsh ~/.zsh/functions/
-```
-
 Add to `~/.zshrc`:
 
 ```sh
-source ~/.zsh/functions/aws-profile-switcher.zsh
+source /path/to/aws-profile-switcher.zsh
 ```
 
 ## Bash
