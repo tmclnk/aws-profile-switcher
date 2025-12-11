@@ -38,7 +38,7 @@ source /path/to/aws-profile-switcher.zsh
 
 ## Bash
 
-**File:** `bash/aws-profile.bash`
+**File:** `bash/aws-profile.sh`
 
 ### Commands
 
@@ -54,8 +54,12 @@ Tab completion is supported for profile names.
 
 ### Installation
 
+```sh
+cp bash/aws-profile.sh ~/.aws-profile.sh
+```
+
 Add to `~/.bashrc` or `~/.bash_profile`:
 
 ```sh
-source /path/to/aws-profile.bash
+source ~/.aws-profile.sh
 ```
