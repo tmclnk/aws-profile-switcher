@@ -2,6 +2,8 @@
 
 Simple shell functions for AWS CLI profile management. Reads your `~/.aws/config` and lets you list and switch between profiles.
 
+Both Bash and ZSH are supported with identical functionality.
+
 ## ZSH
 
 **File:** `zsh/aws-profile-switcher.zsh`
@@ -10,7 +12,7 @@ Simple shell functions for AWS CLI profile management. Reads your `~/.aws/config
 
 - `aws-profile` - list all profiles (current profile highlighted with `*`)
 - `aws-profile <name>` - switch to the specified profile
-- `aws-clear` - unset `AWS_PROFILE` env var
+- `aws-profile clear` - unset `AWS_PROFILE` env var
 
 Tab completion is supported for profile names.
 
@@ -47,7 +49,7 @@ source ~/.zsh/functions/aws-profile-switcher.zsh
 
 - `aws-profile` - list all profiles (current profile highlighted with `*`)
 - `aws-profile <name>` - switch to the specified profile
-- `aws-clear` - unset `AWS_PROFILE` env var
+- `aws-profile clear` - unset `AWS_PROFILE` env var
 
 Tab completion is supported for profile names.
 

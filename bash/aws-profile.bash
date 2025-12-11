@@ -25,14 +25,15 @@ aws-profile() {
                 echo "  $name"
             fi
         done
+    elif [[ "$1" == "clear" ]]; then
+        unset AWS_PROFILE
+        echo "Cleared AWS profile"
     else
         # Switch to specified profile
         export AWS_PROFILE="$1"
         echo "Switched to: ${green}$AWS_PROFILE${reset}"
     fi
 }
-
-alias aws-clear='unset AWS_PROFILE && echo "Cleared AWS profile"'
 
 # Tab completion
 _aws_profile_complete() {
